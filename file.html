@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirect Page</title>
+    <script>
+        function allowAccess() {
+            const userPermission = confirm("Do you want to proceed to the site?");
+            if (userPermission) {
+                window.location.href = "https://coursaa-seven.versal.app/";
+            } else {
+                alert("Access denied.");
+            }
+        }
+    </script>
+</head>
+<body onload="allowAccess()">
+    <h1>Welcome</h1>
+    <p>Please wait while we check your access.</p>
+</body>
+</html>
